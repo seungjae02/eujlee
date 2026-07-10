@@ -124,7 +124,7 @@ const About = () => {
                 Have questions? Our door is always open.
               </Typography>
               <Typography variant="body1" color="text.secondary" sx={{ mt: 1 }}>
-                Call us at <strong>(647) 823-1656</strong> or email <a href="mailto:gracelee.wenature@gmail.com" style={{ color: 'inherit', textDecoration: 'underline' }}>gracelee.wenature@gmail.com</a>.
+                Email us at <a href="mailto:gracelee.wenature@gmail.com" style={{ color: 'inherit', textDecoration: 'underline' }}>gracelee.wenature@gmail.com</a>.
               </Typography>
             </Box>
           </motion.div>

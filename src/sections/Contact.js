@@ -110,12 +110,6 @@ const Contact = () => {
                     <ListItemIcon sx={{ minWidth: 40, mt: 0.5 }}>
                       <PhoneIcon sx={{ color: '#00796b' }} fontSize="medium" />
                     </ListItemIcon>
-                    <ListItemText 
-                      primary="Phone"
-                      secondary={<a href="tel:6478231656" className="contact-link">(647) 823-1656</a>}
-                      primaryTypographyProps={{ fontWeight: 600, color: '#2c3e50' }}
-                      secondaryTypographyProps={{ sx: { mt: 0.5, fontSize: '1rem' } }}
-                    />
                   </ListItem>
                 </List>
                 
