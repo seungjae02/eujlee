@@ -4,39 +4,9 @@ export const servicesData = [
     items: [
       {
         title: "Meet & Greet",
-        description: ["15 minutes Phone Consultation"],
+        description: ["15-minute Phone Consultation"],
         duration: "15 min",
         price: "$0.00"
-      },
-      {
-        title: "Online Health Consultation & Coaching",
-        description: [
-          "A focused comprehensive evaluation of your body's condition, lifestyle, and health goals.",
-          "Disease diagnosis and health coaching for self-care, change your lifestyle, and recommendations for further assessment and treatment procedures."
-        ],
-        duration: "30 min",
-        price: "$75"
-      },
-      {
-        title: "Online/In-Person Health Consultation & Coaching",
-        description: [
-          "A comprehensive evaluation of your body’s condition, lifestyle, and health goals.",
-          "Disease diagnosis and health coaching for self-care, change your lifestyle, and recommendations for further assessment and treatment procedures."
-        ],
-        duration: "60 min",
-        price: "$150"
-      },
-      {
-        title: "Initial Assessment and Treatment (90 min)",
-        description: [
-          "A comprehensive evaluation of your body's condition, lifestyle, and health goals.",
-          "Physical exams.",
-          "Disease diagnosis and Health coaching for self-care to improve the treatment’s effects.",
-          "1st acupuncture treatment and/or other modality treatment, which is best suited for your health condition.",
-          "Spectral Light therapy with Infrared Crystal therapy."
-        ],
-        duration: "90 min",
-        price: "$180"
       },
       {
         title: "Initial Assessment and Treatment (120 min)",
@@ -51,26 +21,6 @@ export const servicesData = [
         price: "$250"
       },
       {
-        title: "Initial Assessment and Treatment (75 min)",
-        description: [
-          "A comprehensive evaluation of your body's condition, lifestyle, and health goals.",
-          "Physical exams.",
-          "Disease diagnosis.",
-          "1st acupuncture treatment and/or other modality treatment, which is best suited for your health condition."
-        ],
-        duration: "75 min",
-        price: "$160"
-      },
-      {
-        title: "Follow-Up Assessment and Treatment (60 min)",
-        description: [
-          "Regular follow-up assessment and treatment for ongoing care.",
-          "Spectral Light therapy with Infrared Crystal therapy."
-        ],
-        duration: "60 min",
-        price: "$120"
-      },
-      {
         title: "Follow-Up Assessment and Treatment (90 min)",
         description: [
           "A comprehensive follow-up assessment and treatment for ongoing care.",
@@ -80,12 +30,32 @@ export const servicesData = [
         price: "$150"
       },
       {
-        title: "Follow-Up Assessment and Treatment (45 min)",
+        title: "Follow-Up Assessment and Treatment for Chronic Internal Conditions - 90 minutes (90 min)",
         description: [
-          "Compact follow-up assessment and treatment for ongoing care."
+          "A comprehensive follow-up assessment and treatment for ongoing care.",
+          "Spectral Light therapy with Infrared Crystal therapy.",
+          "For disease conditions which indicate special care for additional regular interventions and prescriptions for the treatment."
         ],
-        duration: "45 min",
-        price: "$100"
+        duration: "90 min",
+        price: "$180"
+      },
+      {
+        title: "Initial Online Health Consultation & Coaching",
+        description: [
+          "A comprehensive evaluation of your body’s condition, lifestyle, and health goals.",
+          "Disease diagnosis and health coaching for self-care, lifestyle changes, and recommendations for further assessment and treatment procedures."
+        ],
+        duration: "75 min",
+        price: "$180"
+      },
+      {
+        title: "Follow-Up Online Health Consultation & Coaching",
+        description: [
+          "A focused evaluation of your body’s condition, lifestyle, and health goals.",
+          "Disease diagnosis and health coaching for self-care, lifestyle changes, and recommendations for further assessment and treatment procedures."
+        ],
+        duration: "50 min",
+        price: "$120"
       },
     ]
   },
@@ -94,7 +64,7 @@ export const servicesData = [
     items: [
       {
         title: "Meet & Greet",
-        description: ["15 minutes Phone Consultation"],
+        description: ["15-minute phone consultation"],
         duration: "15 min",
         price: "$0.00"
       },
