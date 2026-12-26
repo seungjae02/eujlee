@@ -112,7 +112,7 @@ const About = () => {
             </Box>
 
             <Typography variant="body1" color="text.secondary" paragraph sx={{ lineHeight: 1.8 }}>
-              Dr. Grace Lee, ND, is a board-certified Naturopathic Doctor (ND) and also a Registered Acupuncturist in Canada and the USA. Prior to her practice at We Nature Balance, Grace served as a medical doctor for 17 years in Seoul, South Korea, and also in Toronto, Canada. In addition to clinical experience, Grace has multiple medical research experiences at university hospitals in South Korea and Canada, which include breast cancer, uterine endometrial cancer, and functional brain MRI with acupuncture.
+              Dr. Grace Lee, ND, is a board-certified Naturopathic Doctor (ND) and also a Registered Acupuncturist (R. Ac.) in Canada and the USA. Prior to her practice at We Nature Balance, Grace served as a medical doctor for 17 years in Seoul, South Korea, and also in Toronto, Canada. In addition to clinical Dr experience, Grace has multiple medical research experiences at university hospitals in South Korea and Canada, which include breast cancer, uterine endometrial cancer, and functional brain MRI with acupuncture.
             </Typography>
 
             <Typography variant="body1" color="text.secondary" paragraph sx={{ lineHeight: 1.8 }}>
