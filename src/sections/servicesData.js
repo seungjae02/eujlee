@@ -57,6 +57,15 @@ export const servicesData = [
         duration: "50 min",
         price: "$120"
       },
+      {
+        title: "Pre- and Post- Embryo Transfer Acupuncture",
+        description: [
+          "CD This acupuncture treatment is for those seeking support before and after IVF fertility retrieval and transfer procedures. This treatment is only for those who are currently in their IVF cycle.",
+          "Weekly preconception acupuncture is beneficial. If you are three or less months away from your IVF cycle and want preconception care, please book an initial acupuncture or initial naturopathic session."
+        ],
+        duration: "60 min",
+        price: "$120"
+      },
     ]
   },
   {
