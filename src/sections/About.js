@@ -43,13 +43,13 @@ const About = () => {
                 Welcome to We Nature Balance, your pathway to a healthier, more active lifestyle. We provide specialized acupuncture treatments tailored to address a wide variety of health conditions.
               </Typography>
               <Typography variant="body1" color="text.secondary" paragraph sx={{ lineHeight: 1.8 }}>
-                Our treatment modalities include <strong>Acupuncture, Cupping, Gua Sha, Moxibustion, Tuina massage, Education, and Health Coaching</strong> - to help individuals with a variety of health issues include, but not limited to: pain management, musculoskeletal problems, fertility issues, gynecology/hormonal conditions (PCOS, Dysmenorrhea, Endometriosis, PMS), pregnancy support care, depression/anxiety, insomnia, digestion problems, skin issues, cancer patient support, etc. 
+                Our treatment modalities include <strong>Acupuncture, Cupping, Gua Sha, Moxibustion, Tuina massage, Nutrition, Botanical, Homeopathy, Physical Medicine, Hydrotherapy, Education, and Health Coaching</strong> - to help individuals with a variety of health issues including, but not limited to, pain management, musculoskeletal problems, fertility issues, gynecology/hormonal conditions (PCOS, Dysmenorrhea, Endometriosis, PMS), pregnancy support care, depression/anxiety, insomnia, digestion problems (SIBO), skin issues, cancer patient support, etc.
               </Typography>
               <Typography variant="body1" color="text.secondary" sx={{ fontSize: '1.1rem', lineHeight: 1.8 }}>
                 We also offer <strong>facial rejuvenation acupuncture</strong>—a natural, root-cause approach to graceful aging and skin vitality.
               </Typography>
               <Typography variant="body1" color="text.secondary" paragraph sx={{ lineHeight: 1.8 }}>
-                <strong>Our Approach:</strong> We start by deeply understanding your body’s condition, lifestyle, and goals. Together, we create a proactive healthcare plan emphasizing self-care to maintain your treatment's effects. Whether you need recovery from illness, restoration of yin-yang balance, or disease prevention, we are here to shift your mindset toward a better quality of living.
+                <strong>Our Approach:</strong> We start by deeply understanding your body’s condition, lifestyle, and goals. Together, we create a proactive healthcare plan emphasizing self-care to maintain your treatment's effects. Whether you need recovery from illness, restoration of yin-yang balance, or disease prevention, we are here to shift your mindset toward a better quality of life.
               </Typography>
             </motion.div>
           </Grid>
